@@ -5,3 +5,6 @@
 Supuestos:
 * Los médicos serán los usuarios de la aplicación, estos llevaran las imágenes en formato DICOM para la utilización del software.
 * La ejecución del procesador de imágenes se realizará en el computador del medico.
+
+Actores relevantes:
+* Usuarios (médicos o especialistas)
