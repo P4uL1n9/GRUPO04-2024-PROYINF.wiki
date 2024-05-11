@@ -4,4 +4,4 @@ Los elementos trabajados son los siguientes:
 * [Diagrama de contexto](diagrama-contexto)
 * [Modelo de dominio](modelo-dominio)
 * [Diagramas de secuencia](diagramas-secuencia)
-* [MVC](m-v-c)
+* [MVC](mvc)
