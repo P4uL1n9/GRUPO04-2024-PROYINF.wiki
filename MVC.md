@@ -2,7 +2,7 @@ Actores identificados:
 * Médico o especialista (usuario)
 
 Escenario relevante dentro del contexto de negocio:
-
+* Un médico necesita buscar información de paciente que se encuentra en la cabecera de la imagen rápidamente, debido a una cita u otros motivos.
 
 ## MVC
 
