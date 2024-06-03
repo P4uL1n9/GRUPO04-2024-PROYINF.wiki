@@ -7,4 +7,4 @@ Los elementos trabajados son los siguientes:
 * [MVC](mvc)
 
 En el siguiente apartado se dará a conocer un prototipo del funcionamiento del sistema:
-* [Prototipo del sistema](prototipo-sistema)
+* [Prototipo del sistema](Prototipo-del-sistema)
