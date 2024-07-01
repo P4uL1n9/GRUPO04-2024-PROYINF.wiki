@@ -5,6 +5,6 @@ Según las historias de usuario, los aspectos trabajados de la aplicación fuero
 
 ## Objetivos logrados
 Se lograron cumplir los objetivos del grupo. Se puede visualizar la imagen, se muestra información de la cabecera y se puede buscar en ella. 
-Con esto, el proyecto fue un éxito. 
+Con esto, se puede decir que el proyecto fue un éxito. 
 
 ## Aspectos que influyeron en el resultado final
