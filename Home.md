@@ -8,3 +8,5 @@ Los elementos trabajados son los siguientes:
 
 En el siguiente apartado se dará a conocer un prototipo del funcionamiento del sistema:
 * [Prototipo del sistema](Prototipo-del-sistema)
+
+* [Resultados finales](resultados-finales)
