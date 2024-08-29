@@ -1,4 +1,4 @@
-# Wiki Grupo 04
+# Wiki BroTel Inc
 Los elementos trabajados son los siguientes:
 * [Objetivos y criterios de éxito](objetivos-criterios)
 * [Diagrama de contexto](diagrama-contexto)
@@ -11,4 +11,5 @@ En el siguiente apartado se dará a conocer un prototipo del funcionamiento del 
 
 * [Resultados finales](Resultados-finales)
 Autoevaluación del estado del proyecto:
-*[Autoevaluación](Autoevaluación en SEMAT)
+
+*[Autoevaluación](Autoevaluación-en-SEMAT)
