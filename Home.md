@@ -13,4 +13,4 @@ En el siguiente apartado se dará a conocer un prototipo del funcionamiento del 
 
 Autoevaluación del estado del proyecto:
 
-*[Autoevaluación](Autoevaluación-en-SEMAT)
+* [Autoevaluación](Autoevaluación-en-SEMAT)
